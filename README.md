@@ -1,16 +1,32 @@
-## Hi there 👋
+<div align="center">
+  <img src="assets/banner.svg" alt="ZFX-Project" width="100%" />
+</div>
 
-<!--
-**ZFX-Project/ZFX-Project** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br/>
 
-Here are some ideas to get you started:
+Делаю прикладные проекты и инструменты под разные задачи: от системных утилит и десктоп-приложений под Windows до AI-воркфлоу, парсеров и автоматизации рутины.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> Если задачу приходится делать руками больше двух раз — проще собрать инструмент, который сделает её за 10 секунд и проверит сам себя.
+
+---
+
+### Чем занимаюсь
+
+- **Прикладной софт и утилиты** — десктоп-инструменты, оверлеи, CLI и автоматизация процессов
+- **AI-инструменты и агенты** — скиллы, пайплайны генерации, разбор документов и медиа
+- **Системная разработка и сети** — интеграции с Windows API, сетевая логика, прототипирование под ключ
+
+---
+
+### Текущие проекты
+
+Репозиторий постепенно наполняется новыми кейсами и экспериментами:
+
+| Проект | Описание | Стек |
+|---|---|---|
+| **[Cisco Shem v2](https://github.com/ZFX-Project/cisco-shem-genirate)** | Автономный генератор и AI-скилл для сборки схем, симуляции, фоновых скриншотов и отчётов по ГОСТ | `Python` · `Win32 API` · `OCR` |
+| **[FortniteChestCounter](https://github.com/ZFX-Project/FortniteChestCounter)** | Прозрачный оверлей-счётчик сундуков и шанса жетона для ивентов с RU/EN-интерфейсом | `C#` · `.NET` · `Overlay UI` |
+
+---
+
+Новые кейсы, видео-демо и разборы разработки выходят в Telegram: **[t.me/zfxgh](https://t.me/zfxgh)**
